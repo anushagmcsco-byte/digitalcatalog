@@ -1,0 +1,6 @@
+{
+  "name": "Digital Book Catalog",
+  "description": "A comprehensive book catalog featuring category keyboard shortcuts (1 for School, 2 for Fiction, 3 for Non-Fiction, 4 for Reference), instant search, and interactive user rating system.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
